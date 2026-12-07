@@ -1,8 +1,8 @@
-KIRCHENSAMMLER – Version 1.1.0
+KIRCHENSAMMLER – Version 1.1.1
 ================================
 Persönliche, installierbare Web-App (PWA), ohne Konto oder Synchronisierung.
 
-1. UPDATE VON VERSION 1.0 – BITTE ZUERST SICHERN
+1. UPDATE VON VERSION 1.0 / 1.1 – BITTE ZUERST SICHERN
 ------------------------------------------------
 1) Bestehende App über das iPhone-App-Symbol öffnen.
 2) Zahnrad > Sicherung exportieren > in Dateien/iCloud Drive speichern.
@@ -19,13 +19,19 @@ Persönliche, installierbare Web-App (PWA), ohne Konto oder Synchronisierung.
    Anschließend vollständig schließen und erneut öffnen. Der Service Worker
    übernimmt die neue Version. Falls noch die alte Version erscheint, die App
    nochmals bei bestehender Internetverbindung schließen und öffnen.
-7) Zahnrad > Über die App: Version 1.1.0. Prüfe Besuche und eigene Fotos.
+7) Zahnrad > Über die App: Version 1.1.1. Prüfe Besuche und eigene Fotos.
    Die bisherige Datenbank und alle Kirchen-IDs werden weiterverwendet.
    Die App nicht löschen, Website-Daten nicht löschen, nicht neu installieren.
 8) Falls persönliche Daten fehlen: zunächst sicherstellen, dass du dieselbe
    Home-Bildschirm-App geöffnet hast. Dann die zuvor erstellte JSON-Sicherung
    über Einstellungen importieren. Wähle Zusammenführen, falls neue Einträge
    erhalten bleiben sollen, oder vollständiges Wiederherstellen.
+
+Korrektur 1.1.1: Beide Wikimedia-Bildserver werden akzeptiert und offline
+zwischengespeichert. Bildbreite 500 px; bei fehlendem Wikipedia-Hauptbild
+wird nach dem Wikidata-Bild gesucht. Bei fehlenden Fotos kann in der
+Kirchendetailansicht „Erneut laden“ gewählt werden. Keine Änderung der
+persönlichen Datenbank.
 
 2. NEUINSTALLATION (FALLS NOCH NICHT INSTALLIERT)
 --------------------------------------------------
