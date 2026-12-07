@@ -1,0 +1,108 @@
+Bad Staffelstein-Vierzehnheiligen|Basilika Vierzehnheiligen|Bayern|Bamberg
+Berlin|St. Johannes-Basilika|Berlin|Militärordinariat|K
+Altötting|St. Anna|Bayern|Passau
+Ettal|Klosterbasilika Mariä Himmelfahrt|Bayern|München und Freising
+Trier|St. Matthias|Rheinland-Pfalz|Trier
+Köln|St. Gereon|Nordrhein-Westfalen|Köln
+Köln|St. Ursula|Nordrhein-Westfalen|Köln
+Kevelaer|Marienbasilika|Nordrhein-Westfalen|Münster
+Worms|Dom St. Peter|Rheinland-Pfalz|Mainz
+Bamberg|Bamberger Dom|Bayern|Bamberg|K
+Speyer|Speyerer Dom|Rheinland-Pfalz|Speyer|K
+Seligenstadt|St. Marcellinus und Petrus|Hessen|Mainz
+Ottobeuren|St. Alexander und Theodor|Bayern|Augsburg
+Maria Laach|Abteikirche Mariä Himmelfahrt|Rheinland-Pfalz|Trier
+Marienstatt|Abteikirche Mariä Himmelfahrt|Rheinland-Pfalz|Limburg
+Berlin|St.-Hedwigs-Kathedrale|Berlin|Berlin|K
+Niddatal-Ilbenstadt|St. Peter und Paul|Hessen|Mainz
+Bingen am Rhein|St. Martin|Rheinland-Pfalz|Mainz
+Niederaltaich|St. Mauritius|Bayern|Passau
+Xanten|St. Viktor (Xantener Dom)|Nordrhein-Westfalen|Münster
+Tuntenhausen|Mariä Himmelfahrt|Bayern|München und Freising
+Gößweinstein|Heiligste Dreifaltigkeit|Bayern|Bamberg
+Prüm|St. Salvator|Rheinland-Pfalz|Trier
+Berlin-Steglitz|Rosenkranz-Basilika|Berlin|Berlin
+Trier|Liebfrauenkirche|Rheinland-Pfalz|Trier
+Köln|St. Severin|Nordrhein-Westfalen|Köln
+Werl|Wallfahrtsbasilika Mariä Heimsuchung|Nordrhein-Westfalen|Paderborn
+Konstanz|Konstanzer Münster|Baden-Württemberg|Freiburg
+Bonn|Bonner Münster|Nordrhein-Westfalen|Köln
+Weingarten|St. Martin und Oswald|Baden-Württemberg|Rottenburg-Stuttgart
+Aschaffenburg|St. Peter und Alexander|Bayern|Würzburg
+Trier|St. Paulin|Rheinland-Pfalz|Trier
+St. Wendel|St. Wendelin|Saarland|Trier
+Kall-Steinfeld|Kloster Steinfeld|Nordrhein-Westfalen|Aachen
+Walldürn|St. Georg|Baden-Württemberg|Freiburg
+Hildesheim|St. Godehard|Niedersachsen|Hildesheim
+Ellwangen|St. Vitus|Baden-Württemberg|Rottenburg-Stuttgart
+Regensburg|St. Emmeram|Bayern|Regensburg
+Regensburg|Alte Kapelle|Bayern|Regensburg
+Ingolstadt|Liebfrauenmünster|Bayern|Eichstätt
+Köln|St. Maria im Kapitol|Nordrhein-Westfalen|Köln
+Köln|St. Aposteln|Nordrhein-Westfalen|Köln
+Altenstadt|St. Michael|Bayern|Augsburg
+Düsseldorf-Kaiserswerth|St. Suitbertus|Nordrhein-Westfalen|Köln
+Waldsassen|Stiftsbasilika Mariä Himmelfahrt|Bayern|Regensburg
+Kempten|St. Lorenz|Bayern|Augsburg
+Uhldingen-Mühlhofen|Wallfahrtskirche Birnau|Baden-Württemberg|Freiburg
+Benediktbeuern|St. Benedikt|Bayern|Augsburg
+Mönchengladbach|Münster St. Vitus|Nordrhein-Westfalen|Aachen
+Augsburg|St. Ulrich und Afra|Bayern|Augsburg
+Dormagen-Knechtsteden|Klosterbasilika St. Andreas|Nordrhein-Westfalen|Köln
+Düsseldorf|St. Lambertus|Nordrhein-Westfalen|Köln
+Saarbrücken|St. Johann|Saarland|Trier
+Cloppenburg-Bethen|St. Marien|Niedersachsen|Münster
+Scheyern|Klosterbasilika Mariä Himmelfahrt und Heilig Kreuz|Bayern|München und Freising
+Dillingen an der Donau|St. Peter und Paul|Bayern|Augsburg|C
+Amberg|St. Martin|Bayern|Regensburg
+Düsseldorf-Gerresheim|St. Margareta|Nordrhein-Westfalen|Köln
+Osterhofen-Altenmarkt|St. Margareta|Bayern|Passau
+Straubing|St. Jakob|Bayern|Regensburg
+Koblenz|St. Kastor|Rheinland-Pfalz|Trier
+Ulm-Wiblingen|St. Martin|Baden-Württemberg|Rottenburg-Stuttgart
+Marktleugast-Marienweiher|Mariä Heimsuchung|Bayern|Bamberg
+Essen-Werden|St. Ludgerus|Nordrhein-Westfalen|Essen
+Köln|St. Kunibert|Nordrhein-Westfalen|Köln
+Hannover|St. Clemens|Niedersachsen|Hildesheim
+Wemding|Maria Brünnlein|Bayern|Eichstätt
+Landshut|St. Martin|Bayern|München und Freising
+Fritzlar|Dom St. Peter|Hessen|Fulda
+Neuss|Quirinus-Münster|Nordrhein-Westfalen|Köln
+Kiedrich|St. Valentinus|Hessen|Limburg
+Herrieden|St. Vitus und Deocar|Bayern|Eichstätt
+Lippetal-Herzfeld|St. Ida|Nordrhein-Westfalen|Münster
+Wuppertal|St. Laurentius|Nordrhein-Westfalen|Köln
+Boppard|St. Severus|Rheinland-Pfalz|Trier
+Duderstadt|St. Cyriakus|Niedersachsen|Hildesheim
+Wechselburg|Basilika Heilig Kreuz|Sachsen|Dresden-Meißen
+Ochsenhausen|St. Georg|Baden-Württemberg|Rottenburg-Stuttgart
+Reichenau-Mittelzell|Münster St. Maria und Markus|Baden-Württemberg|Freiburg
+Aachen|Aachener Dom|Nordrhein-Westfalen|Aachen|K|N
+Augsburg|Augsburger Dom|Bayern|Augsburg|K|N
+Dresden|Kathedrale Ss. Trinitatis (Hofkirche)|Sachsen|Dresden-Meißen|K|N
+Bautzen|Dom St. Petri|Sachsen|Dresden-Meißen|C|N
+Eichstätt|Eichstätter Dom|Bayern|Eichstätt|K|N
+Erfurt|Erfurter Dom|Thüringen|Erfurt|K|N
+Essen|Essener Dom|Nordrhein-Westfalen|Essen|K|N
+Freiburg im Breisgau|Freiburger Münster|Baden-Württemberg|Freiburg|K|N
+Fulda|Fuldaer Dom|Hessen|Fulda|K|N
+Görlitz|St. Jakobus|Sachsen|Görlitz|K|N
+Hamburg|St. Marien-Dom|Hamburg|Hamburg|K|N
+Schwerin|St. Anna|Mecklenburg-Vorpommern|Hamburg|C|N
+Hildesheim|Mariendom|Niedersachsen|Hildesheim|K|N
+Köln|Kölner Dom|Nordrhein-Westfalen|Köln|K|N
+Limburg an der Lahn|Limburger Dom|Hessen|Limburg|K|N
+Magdeburg|St. Sebastian|Sachsen-Anhalt|Magdeburg|K|N
+Mainz|Mainzer Dom|Rheinland-Pfalz|Mainz|K|N
+München|Frauenkirche|Bayern|München und Freising|K|N
+München|Kathedrale Maria Schutz und St. Andreas|Bayern|Ukrainische Apostolische Exarchie|K|N
+Freising|Freisinger Dom|Bayern|München und Freising|C|N
+Münster|St.-Paulus-Dom|Nordrhein-Westfalen|Münster|K|N
+Osnabrück|Dom St. Peter|Niedersachsen|Osnabrück|K|N
+Paderborn|Paderborner Dom|Nordrhein-Westfalen|Paderborn|K|N
+Passau|Dom St. Stephan|Bayern|Passau|K|N
+Regensburg|Regensburger Dom|Bayern|Regensburg|K|N
+Rottenburg am Neckar|Dom St. Martin|Baden-Württemberg|Rottenburg-Stuttgart|K|N
+Stuttgart|St. Eberhard|Baden-Württemberg|Rottenburg-Stuttgart|C|N
+Trier|Trierer Dom|Rheinland-Pfalz|Trier|K|N
+Würzburg|Würzburger Dom|Bayern|Würzburg|K|N
