@@ -1,4 +1,4 @@
-KIRCHENSAMMLER – Version 1.1.1
+KIRCHENSAMMLER – Version 1.1.2
 ================================
 Persönliche, installierbare Web-App (PWA), ohne Konto oder Synchronisierung.
 
@@ -19,7 +19,7 @@ Persönliche, installierbare Web-App (PWA), ohne Konto oder Synchronisierung.
    Anschließend vollständig schließen und erneut öffnen. Der Service Worker
    übernimmt die neue Version. Falls noch die alte Version erscheint, die App
    nochmals bei bestehender Internetverbindung schließen und öffnen.
-7) Zahnrad > Über die App: Version 1.1.1. Prüfe Besuche und eigene Fotos.
+7) Zahnrad > Über die App: Version 1.1.2. Prüfe Besuche und eigene Fotos.
    Die bisherige Datenbank und alle Kirchen-IDs werden weiterverwendet.
    Die App nicht löschen, Website-Daten nicht löschen, nicht neu installieren.
 8) Falls persönliche Daten fehlen: zunächst sicherstellen, dass du dieselbe
@@ -27,11 +27,12 @@ Persönliche, installierbare Web-App (PWA), ohne Konto oder Synchronisierung.
    über Einstellungen importieren. Wähle Zusammenführen, falls neue Einträge
    erhalten bleiben sollen, oder vollständiges Wiederherstellen.
 
-Korrektur 1.1.1: Beide Wikimedia-Bildserver werden akzeptiert und offline
-zwischengespeichert. Bildbreite 500 px; bei fehlendem Wikipedia-Hauptbild
-wird nach dem Wikidata-Bild gesucht. Bei fehlenden Fotos kann in der
-Kirchendetailansicht „Erneut laden“ gewählt werden. Keine Änderung der
-persönlichen Datenbank.
+Änderungen 1.1.2: Nur eigene Fotos aus eingetragenen Besuchen werden
+angezeigt. Ohne eigene Fotos erscheinen kompakte Textkarten ohne Bildfläche.
+Gedenktage (geboten und nicht geboten) behalten die Farbe der Kirchenjahreszeit.
+Feste, Hochfeste und höherrangige liturgische Tage können die Farbe ändern.
+Die bisherigen Optionen Rosa und Schwarz bleiben erhalten. Die persönlichen
+Daten bleiben unverändert. Der alte öffentliche Bildcache wird entfernt.
 
 2. NEUINSTALLATION (FALLS NOCH NICHT INSTALLIERT)
 --------------------------------------------------
@@ -45,11 +46,10 @@ Nur Programmdateien hochladen, niemals persönliche Sicherungsdateien.
 -------------------
 - Sammlung: Kachelansicht standardmäßig, Listenansicht optional. Suche und
   ausklappbare Filter nach Kategorie, Bundesland, Bistum und Besuchsstatus.
-- Unbesuchte Kirchen: lizenzgeprüft abrufbares Verzeichnisfoto in Schwarz-Weiß.
-  Nach dem ersten Besuch wird das Bild farbig. Sind eigene Fotos vorhanden,
-  erscheint automatisch das erste eigene Foto; in der Galerie kann jedes
-  eigene Foto als Titelbild gesetzt werden. Löschen des Titelbilds führt zum
-  nächsten eigenen Bild bzw. zum Verzeichnisfoto.
+- Nur eigene Besuchsfotos werden angezeigt. Das erste eigene Foto wird
+  automatisch zum Titelbild; in der Galerie kann jedes eigene Foto als
+  Titelbild gewählt werden. Ohne Fotos gibt es keine Bildfläche. Wird das
+  letzte Foto gelöscht, verschwindet die Bildfläche.
 - Eigene Fotos: mehrere gleichzeitig auswählen, Standard oder hohe Qualität
   (1600/2400 Pixel längste Seite), Bildunterschrift, Vollbild und Wischgeste.
 - Übersicht, Sammlung, Karte, Chronik als vier Hauptbereiche. Statistik über
@@ -80,24 +80,18 @@ Basilicae minores. Mehrfachzuordnungen sind zusammengeführt. Basisverzeichnis:
 https://gcatholic.org/churches/data/cathDE
 https://gcatholic.org/churches/data/basDE
 Die Katalog-IDs und grundlegenden Informationen sind gegenüber 1.0 unverändert.
-Die 108 zugeordneten Wikipedia-Artikeltitel werden beim Anzeigen der Kirchen
-online abgefragt; die Bilddatei wird nur angezeigt, wenn Commons eine geeignete
-freie Lizenz ausweist (CC BY, CC BY-SA, CC0 oder Public Domain). Urheber,
-Lizenz, Originaldatei werden in der Kirchendetailansicht angegeben.
-Bereits geladene Bilder werden nach Möglichkeit im öffentlichen Bildcache
-gehalten. Bei fehlender Verbindung, fehlendem Bild, unpassendem Artikel oder
-fehlender Lizenz erscheint das Kirchensymbol. Die Artikelzuordnungen und
-Fotos konnten nicht vollständig einzeln online verifiziert werden. Es sind
-keine 108 fertigen Bilddateien in der ZIP enthalten. Teilweise fehlen exakte
-Straßenadressen. Kartenpositionen sind bis zur Übernahme von Wikipedia-
-Koordinaten ungefähre Werte. Selbst bearbeitete Koordinaten haben Vorrang.
+Wikipedia-Artikellinks bleiben als optionale Informationsquelle erhalten.
+Keine automatischen Wikipedia- oder Wikimedia-Abfragen mehr. Bereits
+abgerufene öffentliche Koordinaten bleiben für die Karte nutzbar. Neue
+Kartenpositionen sind teilweise ungefähre Werte; exakte Koordinaten können
+von Hand hinterlegt werden. Teilweise fehlen exakte Straßenadressen.
 Kalender: https://www.eucharistiefeier.de/lk/api-hilfe.php
 Die Kalenderschnittstelle läuft in einem isolierten Sandbox-Frame, ohne
 Zugriff auf persönliche App-Daten. Diözesane Eigenkalender sind nicht enthalten.
 OpenStreetMap: https://www.openstreetmap.org/copyright
 Wikipedia-Texte: CC BY-SA, Artikel- und Versionsgeschichte als Quellenlink.
 Keine persönlichen Fotos oder Besuchsdaten werden an diese Dienste gesendet;
-Abrufe öffentlicher Bilder, Karten und Kalender erfolgen online. Der Host
+Abrufe von Karten und Kalender erfolgen online. Der Host
 und diese Dienste sehen die normalen HTTP-Verbindungsdaten.
 EXIF-Datumserkennung, vollständig redaktionell recherchierte Adressen, Baustile,
 Baujahre, eigene Kategorien, Favoriten und PDF-Fotobuch noch nicht enthalten.
@@ -112,9 +106,10 @@ Nicht darauf verlassen, dass Safari und die Home-Bildschirm-App denselben
 Speicher verwenden. App immer über das vorhandene Symbol starten.
 Auch dauerhafter Web-Speicher ist kein Ersatz für externe Sicherungen.
 JSON-/ZIP-Sicherung enthält persönliche, unverschlüsselte Daten.
-Alle JavaScript-Dateien wurden auf Syntaxfehler geprüft. Isolierte Tests:
-108 unveränderte IDs, Kategorien, Kalenderberechnung, Verarbeitung älterer
-Sicherungen, eigenes Titelbild, Rückfall bei Löschung, Schwarz-Weiß-Logik,
-Zusammenführen und ZIP-Erstellung/Import erfolgreich. Ein echter Browser- und
-iPhone-Test sowie die Live-Abfrage der externen Dienste waren in der
-Entwicklungsumgebung nicht möglich. Vor umfangreicher Nutzung bitte prüfen.
+Die JavaScript-Dateien wurden auf Syntaxfehler geprüft. Die Kalenderlogik
+verwendet den Rang (Grad 1–13); Gedenktage ändern die saisonale Farbe nicht.
+Die Offline-Berechnung bleibt eine Näherung (insbesondere verschobene Feste
+und regionale Eigenfeste). Ein echter iPhone-Test steht weiterhin aus.
+16 isolierte Kalenderprüfungen und 8 Prüfungen der Foto-/Kartenlogik
+waren erfolgreich. Der Browser-Test wurde durch die Umgebung blockiert;
+die Live-Kalenderabfrage wurde nicht getestet.
